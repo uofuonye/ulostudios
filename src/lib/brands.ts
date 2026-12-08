@@ -31,4 +31,24 @@ export const brands: Brand[] = [
     imageStyle: "contain",
     status: "live",
   },
+  {
+    name: "Groove Lab",
+    slug: "groove-lab",
+    category: "Dance & Music",
+    description:
+      "Learn dances from around the world with a 3D teacher, free. Groove Lab breaks down Afrobeats, Amapiano, hip-hop, K-pop, and more, a few counts at a time.",
+    url: "https://lemon-mud-0416d821e.3.azurestaticapps.net",
+    image: "/groove-lab.jpg",
+    status: "live",
+  },
+  {
+    name: "The Beta Consumer",
+    slug: "the-beta-consumer",
+    category: "Tech & Media",
+    description:
+      "The verdict on new tech. The Beta Consumer makes AI make sense for everyday people with honest reviews, how-tos, and explainers.",
+    url: "https://thebetaconsumer.com",
+    image: "/the-beta-consumer-logo.png",
+    status: "live",
+  },
 ];
