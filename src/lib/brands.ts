@@ -37,7 +37,7 @@ export const brands: Brand[] = [
     category: "Dance & Music",
     description:
       "Learn dances from around the world with a 3D teacher, free. Groove Lab breaks down Afrobeats, Amapiano, hip-hop, K-pop, and more, a few counts at a time.",
-    url: "https://lemon-mud-0416d821e.3.azurestaticapps.net",
+    url: "https://mygroovelab.com/",
     image: "/groove-lab.jpg",
     status: "live",
   },
